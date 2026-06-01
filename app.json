@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "sistema-facturacion-movil",
+    "slug": "sistema-facturacion-movil",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.anonymous.sistemafacturacionmovil"
+    },
+    "sdkVersion": "54.0.0"
+  }
+}
